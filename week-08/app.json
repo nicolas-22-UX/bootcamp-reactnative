@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Proyectos - Autenticación",
+    "slug": "week-08-autenticacion",
+    "scheme": "bootcampauth08",
+    "version": "1.0.0",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.bootcamp.proyectos.semana08"
+    },
+    "ios": {
+      "bundleIdentifier": "com.bootcamp.proyectos.semana08"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-web-browser"
+    ]
+  }
+}
