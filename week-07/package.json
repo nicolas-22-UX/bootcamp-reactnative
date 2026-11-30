@@ -1,0 +1,35 @@
+{
+  "name": "week-07-persistencia-local",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "tsc": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "5.4.0",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-navigation/native": "7.5.2",
+    "@react-navigation/native-stack": "7.17.10",
+    "@tanstack/react-query": "5.101.2",
+    "axios": "1.18.1",
+    "expo": "57.0.34",
+    "expo-secure-store": "57.0.4",
+    "expo-status-bar": "57.0.1",
+    "react": "19.2.3",
+    "react-hook-form": "7.81.0",
+    "react-native": "0.86.3",
+    "react-native-mmkv": "4.3.2",
+    "react-native-nitro-modules": "0.36.1",
+    "react-native-safe-area-context": "5.7.0",
+    "react-native-screens": "4.26.2",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@babel/core": "7.29.7",
+    "@types/react": "19.2.17",
+    "typescript": "6.0.3"
+  }
+}

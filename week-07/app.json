@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Proyectos - Persistencia",
+    "slug": "week-07-persistencia",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.bootcamp.proyectos.semana07"
+    },
+    "ios": {
+      "bundleIdentifier": "com.bootcamp.proyectos.semana07"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-status-bar"
+    ]
+  }
+}
