@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Rescate Empresa de proyectos de software",
+    "slug": "reto-empresa-de-proyectos-de-software",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
